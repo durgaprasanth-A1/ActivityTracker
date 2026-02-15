@@ -282,6 +282,7 @@ class App {
     workout.click();
   }
 
+  // set local storage
   _setLocalStorage() {
     localStorage.setItem('workouts', JSON.stringify(this.#workouts));
   }
