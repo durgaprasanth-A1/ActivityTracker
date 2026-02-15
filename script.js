@@ -279,6 +279,7 @@ class App {
       },
     });
 
+    // validates the form
     workout.click();
   }
 
